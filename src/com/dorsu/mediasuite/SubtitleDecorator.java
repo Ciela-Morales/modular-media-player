@@ -1,0 +1,2 @@
+package com.dorsu.mediasuite;
+public class SubtitleDecorator extends RendererDecorator { public SubtitleDecorator(Renderer wrapped) { super(wrapped); } public void render(String mediaData) { System.out.println("Rendering subtitles"); wrapped.render(mediaData); } }

@@ -1,0 +1,2 @@
+package com.dorsu.mediasuite;
+public class WatermarkDecorator extends RendererDecorator { public WatermarkDecorator(Renderer wrapped) { super(wrapped); } public void render(String mediaData) { System.out.println("Applying watermark"); wrapped.render(mediaData); } }
